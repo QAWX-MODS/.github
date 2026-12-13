@@ -1,3 +1,5 @@
+![QAWX MODS](./qawx_mods_horizon_gothique_industriel.png)
+
 # QAWX MODS
 
 **Less clutter. More immersion.**
